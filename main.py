@@ -15,8 +15,12 @@ OUTPUT_PATH = "/output/entry.txt"
 
 
 def get_entry() -> str:
-    """Return the winning line, byte for byte."""
-    return ENTRY
+    """Return the winning line, byte for byte.
+
+    Panel pick (9.3/10): the three-step smart-fridge escalation beat the
+    elevator debate (9.0) on absurdity and payoff; see SCORECARD.md.
+    """
+    return "Sorry I'm late — my smart fridge ordered groceries, my smart door locked me in to receive them, and the delivery driver is now chairing the meeting."
 
 
 def main() -> None:
